@@ -98,6 +98,14 @@ public class   Empleado  extends Persona{
 		return "Empleado [salario=" + salario + ", departamento=" + departamento + ", getNombre()=" + getNombre()
 				+ ", getPrimerApellido()=" + getPrimerApellido() + ", getSegundoApellido()=" + getSegundoApellido()
 				+ ", getGenero()=" + getGenero() + "]";
+		
+	}
+
+	@Override
+	public Void muestraHorarioDeComida() {
+		// TODO Auto-generated method stub
+		System.out.println("Un empleado come entre las 14:00 y las 15:00 horas");
+		
 	}
 	
 }

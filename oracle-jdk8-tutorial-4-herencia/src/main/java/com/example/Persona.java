@@ -52,4 +52,11 @@ public class Persona {
 		this.genero = genero;
 	}
 
+	//Metodo que muestra el horario de comida de una persona
+	public Void muestraHorarioDeComida(){
+	System.out.println("Una persona come entre las 13:00 y 16:00 horas");
+	
+	// Mostrar el horario de comida del empleado4
+	empleado4
+	}
 }
